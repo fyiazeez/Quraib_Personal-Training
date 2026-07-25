@@ -1,726 +1,740 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Quraib — Certified Personal Trainer | Private 1-on-1 Online Coaching, Dubai</title>
-<meta name="description" content="Quraib is a Certified Personal Trainer and Gym Coach at Go GYM Dubai, Al Qusais, offering private 1-on-1 online coaching for weight loss, lean muscle building and athletic performance.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230A0B0A'/%3E%3Cpath d='M20 50h6M74 50h6M30 38v24M70 38v24M30 50h40' stroke='%2314C687' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700;800;900&amp;family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
-<style>
-  :root{
-    --black:#0A0B0A;
-    --charcoal:#131513;
-    --graphite:#1C201D;
-    --hairline:#2A2F2B;
-    --steel:#93998F;
-    --bone:#F3F4EF;
-    --emerald:#17D492;
-    --emerald-2:#0B8F63;
-    --emerald-deep:#064434;
-    --emerald-dim:rgba(23,212,146,.12);
-    --amber:#E3B24B;
-    --radius-lg:22px;
-    --radius-md:14px;
-    --radius-sm:8px;
-    --maxw:1240px;
-    --ease:cubic-bezier(.16,.84,.44,1);
-  }
-  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;scroll-behavior:auto !important}}
-  body{
-    background:var(--black);
-    color:var(--bone);
-    font-family:'Inter',sans-serif;
-    -webkit-font-smoothing:antialiased;
-    line-height:1.6;
-    overflow-x:hidden;
-  }
-  img{max-width:100%;display:block}
-  a{color:inherit;text-decoration:none}
-  ul{list-style:none}
-  button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
-  input,textarea{font:inherit;color:inherit}
-  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
-  .eyebrow{
-    font-family:'JetBrains Mono',monospace;
-    font-size:12.5px;
-    letter-spacing:.16em;
-    text-transform:uppercase;
-    color:var(--emerald);
-    display:inline-flex;
-    align-items:center;
-    gap:10px;
-    font-weight:500;
-  }
-  .eyebrow::before{content:"";width:22px;height:1px;background:var(--emerald)}
-  h1,h2,h3,h4{font-family:'Unbounded',sans-serif;font-weight:800;letter-spacing:-.01em;line-height:1.08}
-  h2{font-size:clamp(2rem,4.2vw,3rem);margin-bottom:14px}
-  h3{font-size:1.25rem}
-  p{color:var(--steel)}
-  .section{padding:min(11vw,110px) 0}
-  .section-head{max-width:640px;margin-bottom:56px}
-  .section-head.center{margin-left:auto;margin-right:auto;text-align:center}
-  .btn{
-    display:inline-flex;align-items:center;justify-content:center;gap:10px;
-    font-family:'Inter',sans-serif;font-weight:700;font-size:15px;
-    padding:16px 30px;border-radius:100px;transition:transform .3s var(--ease),box-shadow .3s var(--ease),background .3s var(--ease);
-    white-space:nowrap;
-  }
-  .btn-primary{
-    background:linear-gradient(135deg,var(--emerald),var(--emerald-2));
-    color:#04140E;
-    box-shadow:0 8px 30px -8px rgba(23,212,146,.55);
-  }
-  .btn-primary:hover{transform:translateY(-3px);box-shadow:0 14px 36px -8px rgba(23,212,146,.7)}
-  .btn-ghost{
-    border:1px solid var(--hairline);
-    color:var(--bone);
-    background:rgba(255,255,255,.02);
-    backdrop-filter:blur(6px);
-  }
-  .btn-ghost:hover{border-color:var(--emerald);background:var(--emerald-dim);transform:translateY(-3px)}
-  .btn-sm{padding:12px 22px;font-size:13.5px}
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quraib — Certified Personal Trainer | Private 1-on-1 Online Coaching, Dubai</title>
+  <meta name="description" content="Quraib is a Certified Personal Trainer and Gym Coach at Go GYM Dubai, Al Qusais, offering private 1-on-1 online coaching for weight loss, lean muscle building and athletic performance.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230A0B0A'/%3E%3Cpath d='M20 50h6M74 50h6M30 38v24M70 38v24M30 50h40' stroke='%2314C687' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700;800;900&amp;family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --black:#0A0B0A;
+      --charcoal:#131513;
+      --graphite:#1C201D;
+      --hairline:#2A2F2B;
+      --steel:#93998F;
+      --bone:#F3F4EF;
+      --emerald:#17D492;
+      --emerald-2:#0B8F63;
+      --emerald-deep:#064434;
+      --emerald-dim:rgba(23,212,146,.12);
+      --amber:#E3B24B;
+      --radius-lg:22px;
+      --radius-md:14px;
+      --radius-sm:8px;
+      --maxw:1240px;
+      --ease:cubic-bezier(.16,.84,.44,1);
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;scroll-behavior:auto !important}}
+    body{
+      background:var(--black);
+      color:var(--bone);
+      font-family:'Inter',sans-serif;
+      -webkit-font-smoothing:antialiased;
+      line-height:1.6;
+      overflow-x:hidden;
+    }
+    img{max-width:100%;display:block}
+    a{color:inherit;text-decoration:none}
+    ul{list-style:none}
+    button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+    input,textarea{font:inherit;color:inherit}
+    .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+    .eyebrow{
+      font-family:'JetBrains Mono',monospace;
+      font-size:12.5px;
+      letter-spacing:.16em;
+      text-transform:uppercase;
+      color:var(--emerald);
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      font-weight:500;
+    }
+    .eyebrow::before{content:"";width:22px;height:1px;background:var(--emerald)}
+    h1,h2,h3,h4{font-family:'Unbounded',sans-serif;font-weight:800;letter-spacing:-.01em;line-height:1.08}
+    h2{font-size:clamp(2rem,4.2vw,3rem);margin-bottom:14px}
+    h3{font-size:1.25rem}
+    p{color:var(--steel)}
+    .section{padding:min(11vw,110px) 0}
+    .section-head{max-width:640px;margin-bottom:56px}
+    .section-head.center{margin-left:auto;margin-right:auto;text-align:center}
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;gap:10px;
+      font-family:'Inter',sans-serif;font-weight:700;font-size:15px;
+      padding:16px 30px;border-radius:100px;transition:transform .3s var(--ease),box-shadow .3s var(--ease),background .3s var(--ease);
+      white-space:nowrap;
+    }
+    .btn-primary{
+      background:linear-gradient(135deg,var(--emerald),var(--emerald-2));
+      color:#04140E;
+      box-shadow:0 8px 30px -8px rgba(23,212,146,.55);
+    }
+    .btn-primary:hover{transform:translateY(-3px);box-shadow:0 14px 36px -8px rgba(23,212,146,.7)}
+    .btn-ghost{
+      border:1px solid var(--hairline);
+      color:var(--bone);
+      background:rgba(255,255,255,.02);
+      backdrop-filter:blur(6px);
+    }
+    .btn-ghost:hover{border-color:var(--emerald);background:var(--emerald-dim);transform:translateY(-3px)}
+    .btn-sm{padding:12px 22px;font-size:13.5px}
 
-  /* ---------- scroll progress "load bar" ---------- */
-  #loadbar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--emerald),var(--amber));z-index:999;width:0%;transition:width .1s linear}
+    /* ---------- scroll progress "load bar" ---------- */
+    #loadbar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--emerald),var(--amber));z-index:999;width:0%;transition:width .1s linear}
 
-  /* ---------- nav ---------- */
-  header{
-    position:fixed;top:0;left:0;right:0;z-index:900;
-    padding:20px 0;
-    transition:padding .35s var(--ease),background .35s var(--ease),border-color .35s var(--ease);
-    border-bottom:1px solid transparent;
-  }
-  header.scrolled{
-    padding:12px 0;
-    background:rgba(10,11,10,.78);
-    backdrop-filter:blur(14px) saturate(140%);
-    border-bottom:1px solid var(--hairline);
-  }
-  nav{display:flex;align-items:center;justify-content:space-between}
-  .logo{display:flex;align-items:center;gap:10px;font-family:'Unbounded',sans-serif;font-weight:800;font-size:19px;letter-spacing:.01em}
-  .logo .mark{width:36px;height:36px;border-radius:9px;background:linear-gradient(135deg,var(--emerald),var(--emerald-deep));display:flex;align-items:center;justify-content:center;flex-shrink:0}
-  .logo .mark svg{width:19px;height:19px}
-  .logo small{display:block;font-family:'JetBrains Mono',monospace;font-size:9.5px;color:var(--steel);letter-spacing:.14em;font-weight:400;margin-top:1px}
-  .nav-links{display:flex;align-items:center;gap:38px}
-  .nav-links a{
-    font-size:14.5px;font-weight:600;color:var(--bone);opacity:.75;position:relative;padding:4px 0;
-    transition:opacity .25s;
-  }
-  .nav-links a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--emerald);transition:width .3s var(--ease)}
-  .nav-links a:hover{opacity:1}
-  .nav-links a:hover::after{width:100%}
-  .nav-cta{display:flex;align-items:center;gap:16px}
-  .burger{display:none;width:42px;height:42px;border-radius:10px;border:1px solid var(--hairline);align-items:center;justify-content:center;flex-direction:column;gap:5px}
-  .burger span{width:18px;height:2px;background:var(--bone);transition:transform .3s,opacity .3s}
-  .burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
-  .burger.open span:nth-child(2){opacity:0}
-  .burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-  .mobile-panel{
-    position:fixed;inset:0 0 auto 0;top:0;z-index:850;
-    background:var(--black);
-    padding:100px 28px 40px;
-    display:flex;flex-direction:column;gap:26px;
-    transform:translateY(-110%);transition:transform .45s var(--ease);
-    height:100vh;overflow-y:auto;
-  }
-  .mobile-panel.open{transform:translateY(0)}
-  .mobile-panel a{font-family:'Unbounded',sans-serif;font-size:28px;font-weight:700}
-  .mobile-panel .btn{width:100%;margin-top:10px}
+    /* ---------- nav ---------- */
+    header{
+      position:fixed;top:0;left:0;right:0;z-index:900;
+      padding:20px 0;
+      transition:padding .35s var(--ease),background .35s var(--ease),border-color .35s var(--ease);
+      border-bottom:1px solid transparent;
+    }
+    header.scrolled{
+      padding:12px 0;
+      background:rgba(10,11,10,.78);
+      backdrop-filter:blur(14px) saturate(140%);
+      border-bottom:1px solid var(--hairline);
+    }
+    nav{display:flex;align-items:center;justify-content:space-between}
+    .logo{display:flex;align-items:center;gap:10px;font-family:'Unbounded',sans-serif;font-weight:800;font-size:19px;letter-spacing:.01em}
+    .logo .mark{width:36px;height:36px;border-radius:9px;background:linear-gradient(135deg,var(--emerald),var(--emerald-deep));display:flex;align-items:center;justify-content:center;flex-shrink:0}
+    .logo .mark svg{width:19px;height:19px}
+    .logo small{display:block;font-family:'JetBrains Mono',monospace;font-size:9.5px;color:var(--steel);letter-spacing:.14em;font-weight:400;margin-top:1px}
+    .nav-links{display:flex;align-items:center;gap:38px}
+    .nav-links a{
+      font-size:14.5px;font-weight:600;color:var(--bone);opacity:.75;position:relative;padding:4px 0;
+      transition:opacity .25s;
+    }
+    .nav-links a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--emerald);transition:width .3s var(--ease)}
+    .nav-links a:hover{opacity:1}
+    .nav-links a:hover::after{width:100%}
+    .nav-cta{display:flex;align-items:center;gap:16px}
+    .burger{display:none;width:42px;height:42px;border-radius:10px;border:1px solid var(--hairline);align-items:center;justify-content:center;flex-direction:column;gap:5px}
+    .burger span{width:18px;height:2px;background:var(--bone);transition:transform .3s,opacity .3s}
+    .burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+    .burger.open span:nth-child(2){opacity:0}
+    .burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+    .mobile-panel{
+      position:fixed;inset:0 0 auto 0;top:0;z-index:850;
+      background:var(--black);
+      padding:100px 28px 40px;
+      display:flex;flex-direction:column;gap:26px;
+      transform:translateY(-110%);transition:transform .45s var(--ease);
+      height:100vh;overflow-y:auto;
+    }
+    .mobile-panel.open{transform:translateY(0)}
+    .mobile-panel a{font-family:'Unbounded',sans-serif;font-size:28px;font-weight:700}
+    .mobile-panel .btn{width:100%;margin-top:10px}
 
-  /* ---------- rail (signature element) ---------- */
-  .rail{
-    position:fixed;right:26px;top:50%;transform:translateY(-50%);z-index:80;
-    display:flex;flex-direction:column;align-items:center;gap:10px;
-    font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--steel);
-  }
-  .rail .set-tag{
-    writing-mode:vertical-rl;text-orientation:mixed;letter-spacing:.14em;
-    padding:14px 0;color:var(--emerald);font-weight:600;
-  }
-  .rail .stem{width:1px;flex:1;background:linear-gradient(var(--hairline),transparent)}
-  @media (max-width:1100px){.rail{display:none}}
+    /* ---------- rail (signature element) ---------- */
+    .rail{
+      position:fixed;right:26px;top:50%;transform:translateY(-50%);z-index:80;
+      display:flex;flex-direction:column;align-items:center;gap:10px;
+      font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--steel);
+    }
+    .rail .set-tag{
+      writing-mode:vertical-rl;text-orientation:mixed;letter-spacing:.14em;
+      padding:14px 0;color:var(--emerald);font-weight:600;
+    }
+    .rail .stem{width:1px;flex:1;background:linear-gradient(var(--hairline),transparent)}
+    @media (max-width:1100px){.rail{display:none}}
 
-  /* ---------- hero ---------- */
-  .hero{
-    position:relative;min-height:100svh;display:flex;align-items:flex-end;
-    padding-top:120px;overflow:hidden;
-  }
-  .hero-bg{position:absolute;inset:0;z-index:0}
-  .hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 25%;filter:saturate(1.05) contrast(1.05)}
-  .hero-bg::after{
-    content:"";position:absolute;inset:0;
-    background:
-      linear-gradient(180deg,rgba(10,11,10,.55) 0%,rgba(10,11,10,.35) 30%,rgba(10,11,10,.75) 78%,var(--black) 100%),
-      linear-gradient(90deg,rgba(10,11,10,.92) 0%,rgba(10,11,10,.35) 48%,rgba(10,11,10,.15) 100%);
-  }
-  .hero-content{position:relative;z-index:2;width:100%;padding-bottom:70px}
-  .hero-inner{max-width:700px}
-  .hero h1{font-size:clamp(2.6rem,6.3vw,5rem);margin:20px 0 18px}
-  .hero h1 em{font-style:normal;color:var(--emerald)}
-  .hero .subhead{
-    font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.05em;color:var(--bone);
-    opacity:.85;margin-bottom:20px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;
-  }
-  .hero .subhead .dot{color:var(--emerald)}
-  .hero .desc{font-size:17px;color:#CBD0C8;max-width:560px;margin-bottom:38px}
-  .hero-ctas{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:56px}
-  .hero-stats{display:flex;gap:0;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.12);padding-top:26px;max-width:640px}
-  .hero-stats div{padding-right:36px;margin-right:36px;border-right:1px solid rgba(255,255,255,.12)}
-  .hero-stats div:last-child{border-right:none;margin-right:0;padding-right:0}
-  .hero-stats strong{display:block;font-family:'Unbounded',sans-serif;font-size:1.7rem;color:var(--bone)}
-  .hero-stats span{font-size:12px;color:var(--steel);text-transform:uppercase;letter-spacing:.06em}
+    /* ---------- hero ---------- */
+    .hero{
+      position:relative;min-height:100svh;display:flex;align-items:flex-end;
+      padding-top:120px;overflow:hidden;
+    }
+    .hero-bg{position:absolute;inset:0;z-index:0}
+    .hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 25%;filter:saturate(1.05) contrast(1.05)}
+    .hero-bg::after{
+      content:"";position:absolute;inset:0;
+      background:
+        linear-gradient(180deg,rgba(10,11,10,.55) 0%,rgba(10,11,10,.35) 30%,rgba(10,11,10,.75) 78%,var(--black) 100%),
+        linear-gradient(90deg,rgba(10,11,10,.92) 0%,rgba(10,11,10,.35) 48%,rgba(10,11,10,.15) 100%);
+    }
+    .hero-content{position:relative;z-index:2;width:100%;padding-bottom:70px}
+    .hero-inner{max-width:700px}
+    .hero h1{font-size:clamp(2.6rem,6.3vw,5rem);margin:20px 0 18px}
+    .hero h1 em{font-style:normal;color:var(--emerald)}
+    .hero .subhead{
+      font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.05em;color:var(--bone);
+      opacity:.85;margin-bottom:20px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;
+    }
+    .hero .subhead .dot{color:var(--emerald)}
+    .hero .desc{font-size:17px;color:#CBD0C8;max-width:560px;margin-bottom:38px}
+    .hero-ctas{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:56px}
+    .hero-stats{display:flex;gap:0;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.12);padding-top:26px;max-width:640px}
+    .hero-stats div{padding-right:36px;margin-right:36px;border-right:1px solid rgba(255,255,255,.12)}
+    .hero-stats div:last-child{border-right:none;margin-right:0;padding-right:0}
+    .hero-stats strong{display:block;font-family:'Unbounded',sans-serif;font-size:1.7rem;color:var(--bone)}
+    .hero-stats span{font-size:12px;color:var(--steel);text-transform:uppercase;letter-spacing:.06em}
 
-  /* ---------- reveal ---------- */
-  .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
-  .reveal.in{opacity:1;transform:translateY(0)}
+    /* ---------- reveal ---------- */
+    .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+    .reveal.in{opacity:1;transform:translateY(0)}
 
-  /* ---------- why choose ---------- */
-  .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-  .why-card{
-    background:var(--charcoal);border:1px solid var(--hairline);border-radius:var(--radius-md);
-    padding:30px 26px;transition:transform .35s var(--ease),border-color .35s var(--ease),background .35s var(--ease);
-  }
-  .why-card:hover{transform:translateY(-6px);border-color:rgba(23,212,146,.4);background:#171B17}
-  .why-card .ic{
-    width:46px;height:46px;border-radius:12px;background:var(--emerald-dim);
-    display:flex;align-items:center;justify-content:center;margin-bottom:20px;color:var(--emerald);
-  }
-  .why-card h3{margin-bottom:8px;font-size:1.05rem}
-  .why-card p{font-size:14.5px}
+    /* ---------- why choose ---------- */
+    .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .why-card{
+      background:var(--charcoal);border:1px solid var(--hairline);border-radius:var(--radius-md);
+      padding:30px 26px;transition:transform .35s var(--ease),border-color .35s var(--ease),background .35s var(--ease);
+    }
+    .why-card:hover{transform:translateY(-6px);border-color:rgba(23,212,146,.4);background:#171B17}
+    .why-card .ic{
+      width:46px;height:46px;border-radius:12px;background:var(--emerald-dim);
+      display:flex;align-items:center;justify-content:center;margin-bottom:20px;color:var(--emerald);
+    }
+    .why-card h3{margin-bottom:8px;font-size:1.05rem}
+    .why-card p{font-size:14.5px}
 
-  /* ---------- programs ---------- */
-  .programs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-  .program-card{
-    position:relative;border-radius:var(--radius-lg);overflow:hidden;
-    border:1px solid var(--hairline);background:var(--charcoal);
-    display:flex;flex-direction:column;min-height:480px;
-    transition:transform .4s var(--ease),box-shadow .4s var(--ease);
-  }
-  .program-card:hover{transform:translateY(-8px);box-shadow:0 24px 50px -20px rgba(0,0,0,.6)}
-  .program-media{position:relative;height:230px;overflow:hidden}
-  .program-media img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
-  .program-card:hover .program-media img{transform:scale(1.08)}
-  .program-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,var(--charcoal) 100%)}
-  .program-tag{
-    position:absolute;top:16px;left:16px;z-index:2;
-    font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em;
-    background:rgba(10,11,10,.6);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.15);
-    padding:6px 12px;border-radius:100px;color:var(--emerald);
-  }
-  .program-body{padding:6px 28px 32px;display:flex;flex-direction:column;flex:1}
-  .program-body h3{font-size:1.35rem;margin-bottom:12px}
-  .program-body p{font-size:14.5px;flex:1;margin-bottom:22px}
-  .program-link{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14px;color:var(--emerald)}
-  .program-link svg{width:16px;height:16px;transition:transform .3s var(--ease)}
-  .program-card:hover .program-link svg{transform:translateX(5px)}
+    /* ---------- programs ---------- */
+    .programs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .program-card{
+      position:relative;border-radius:var(--radius-lg);overflow:hidden;
+      border:1px solid var(--hairline);background:var(--charcoal);
+      display:flex;flex-direction:column;min-height:480px;
+      transition:transform .4s var(--ease),box-shadow .4s var(--ease);
+    }
+    .program-card:hover{transform:translateY(-8px);box-shadow:0 24px 50px -20px rgba(0,0,0,.6)}
+    .program-media{position:relative;height:230px;overflow:hidden}
+    .program-media img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+    .program-card:hover .program-media img{transform:scale(1.08)}
+    .program-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,var(--charcoal) 100%)}
+    .program-tag{
+      position:absolute;top:16px;left:16px;z-index:2;
+      font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em;
+      background:rgba(10,11,10,.6);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.15);
+      padding:6px 12px;border-radius:100px;color:var(--emerald);
+    }
+    .program-body{padding:6px 28px 32px;display:flex;flex-direction:column;flex:1}
+    .program-body h3{font-size:1.35rem;margin-bottom:12px}
+    .program-body p{font-size:14.5px;flex:1;margin-bottom:22px}
+    .program-link{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14px;color:var(--emerald)}
+    .program-link svg{width:16px;height:16px;transition:transform .3s var(--ease)}
+    .program-card:hover .program-link svg{transform:translateX(5px)}
 
-  /* ---------- how it works ---------- */
-  .timeline{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;counter-reset:step}
-  .timeline::before{content:"";position:absolute;top:34px;left:6%;right:6%;height:1px;background:linear-gradient(90deg,var(--hairline),var(--emerald),var(--hairline));z-index:0}
-  .step{position:relative;z-index:1}
-  .step .set{
-    font-family:'JetBrains Mono',monospace;font-size:11.5px;color:var(--emerald);letter-spacing:.1em;
-    display:inline-flex;align-items:center;justify-content:center;
-    width:68px;height:68px;border-radius:50%;background:var(--charcoal);border:1px solid var(--hairline);
-    margin-bottom:22px;flex-direction:column;gap:2px;
-  }
-  .step .set b{font-family:'Unbounded',sans-serif;font-size:20px;color:var(--bone);font-weight:700}
-  .step h3{font-size:1.05rem;margin-bottom:8px}
-  .step p{font-size:14px}
+    /* ---------- how it works ---------- */
+    .timeline{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;counter-reset:step}
+    .timeline::before{content:"";position:absolute;top:34px;left:6%;right:6%;height:1px;background:linear-gradient(90deg,var(--hairline),var(--emerald),var(--hairline));z-index:0}
+    .step{position:relative;z-index:1}
+    .step .set{
+      font-family:'JetBrains Mono',monospace;font-size:11.5px;color:var(--emerald);letter-spacing:.1em;
+      display:inline-flex;align-items:center;justify-content:center;
+      width:68px;height:68px;border-radius:50%;background:var(--charcoal);border:1px solid var(--hairline);
+      margin-bottom:22px;flex-direction:column;gap:2px;
+    }
+    .step .set b{font-family:'Unbounded',sans-serif;font-size:20px;color:var(--bone);font-weight:700}
+    .step h3{font-size:1.05rem;margin-bottom:8px}
+    .step p{font-size:14px}
 
-  /* ---------- about ---------- */
-  .about{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:center}
-  .about-media{position:relative;border-radius:var(--radius-lg);overflow:hidden;aspect-ratio:4/5}
-  .about-media img{width:100%;height:100%;object-fit:cover}
-  .about-badge{
-    position:absolute;bottom:20px;left:20px;right:20px;
-    background:rgba(10,11,10,.55);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.14);
-    border-radius:var(--radius-md);padding:16px 18px;display:flex;align-items:center;gap:14px;
-  }
-  .about-badge .ic{width:40px;height:40px;border-radius:10px;background:var(--emerald-dim);display:flex;align-items:center;justify-content:center;color:var(--emerald);flex-shrink:0}
-  .about-badge strong{display:block;font-size:14px}
-  .about-badge span{font-size:12px;color:var(--steel)}
-  .about-text p{font-size:16.5px;color:#CBD0C8;margin-bottom:18px}
-  .about-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
-  .about-tags span{
-    font-family:'JetBrains Mono',monospace;font-size:12px;padding:8px 14px;border-radius:100px;
-    border:1px solid var(--hairline);color:var(--steel);
-  }
+    /* ---------- about ---------- */
+    .about{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:center}
+    .about-media{position:relative;border-radius:var(--radius-lg);overflow:hidden;aspect-ratio:4/5}
+    .about-media img{width:100%;height:100%;object-fit:cover}
+    .about-badge{
+      position:absolute;bottom:20px;left:20px;right:20px;
+      background:rgba(10,11,10,.55);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.14);
+      border-radius:var(--radius-md);padding:16px 18px;display:flex;align-items:center;gap:14px;
+    }
+    .about-badge .ic{width:40px;height:40px;border-radius:10px;background:var(--emerald-dim);display:flex;align-items:center;justify-content:center;color:var(--emerald);flex-shrink:0}
+    .about-badge strong{display:block;font-size:14px}
+    .about-badge span{font-size:12px;color:var(--steel)}
+    .about-text p{font-size:16.5px;color:#CBD0C8;margin-bottom:18px}
+    .about-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+    .about-tags span{
+      font-family:'JetBrains Mono',monospace;font-size:12px;padding:8px 14px;border-radius:100px;
+      border:1px solid var(--hairline);color:var(--steel);
+    }
 
-  /* ---------- guarantee ---------- */
-  .guarantee{
-    position:relative;border-radius:var(--radius-lg);overflow:hidden;
-    background:radial-gradient(120% 140% at 15% 0%,#0F3327 0%,var(--charcoal) 55%);
-    border:1px solid rgba(23,212,146,.25);
-    padding:min(8vw,72px);
-    text-align:center;
-  }
-  .guarantee::before{
-    content:"";position:absolute;inset:0;opacity:.5;pointer-events:none;
-    background-image:repeating-linear-gradient(120deg,rgba(255,255,255,.025) 0 1px,transparent 1px 34px);
-  }
-  .guarantee-inner{position:relative;max-width:760px;margin:0 auto}
-  .guarantee h2{margin-bottom:20px}
-  .guarantee .eq{
-    font-family:'JetBrains Mono',monospace;font-size:14px;color:var(--emerald);letter-spacing:.05em;
-    display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:26px;
-  }
-  .guarantee p.lead{color:#D3D8CF;font-size:17px;margin-bottom:22px}
-  .guarantee .note{
-    font-size:13.5px;color:var(--steel);border-top:1px solid rgba(255,255,255,.1);padding-top:20px;margin-top:8px;
-  }
+    /* ---------- guarantee ---------- */
+    .guarantee{
+      position:relative;border-radius:var(--radius-lg);overflow:hidden;
+      background:radial-gradient(120% 140% at 15% 0%,#0F3327 0%,var(--charcoal) 55%);
+      border:1px solid rgba(23,212,146,.25);
+      padding:min(8vw,72px);
+      text-align:center;
+    }
+    .guarantee::before{
+      content:"";position:absolute;inset:0;opacity:.5;pointer-events:none;
+      background-image:repeating-linear-gradient(120deg,rgba(255,255,255,.025) 0 1px,transparent 1px 34px);
+    }
+    .guarantee-inner{position:relative;max-width:760px;margin:0 auto}
+    .guarantee h2{margin-bottom:20px}
+    .guarantee .eq{
+      font-family:'JetBrains Mono',monospace;font-size:14px;color:var(--emerald);letter-spacing:.05em;
+      display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:26px;
+    }
+    .guarantee p.lead{color:#D3D8CF;font-size:17px;margin-bottom:22px}
+    .guarantee .note{
+      font-size:13.5px;color:var(--steel);border-top:1px solid rgba(255,255,255,.1);padding-top:20px;margin-top:8px;
+    }
 
-  /* ---------- testimonials ---------- */
-  .test-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-  .test-card{
-    background:var(--charcoal);border:1px solid var(--hairline);border-radius:var(--radius-md);
-    padding:28px;transition:transform .35s var(--ease),border-color .35s;
-  }
-  .test-card:hover{transform:translateY(-5px);border-color:rgba(23,212,146,.35)}
-  .stars{color:var(--amber);font-size:14px;letter-spacing:2px;margin-bottom:16px}
-  .test-card p.quote{color:var(--bone);font-size:15.5px;margin-bottom:22px;font-weight:500}
-  .test-person{display:flex;align-items:center;gap:12px}
-  .test-person img{width:42px;height:42px;border-radius:50%;object-fit:cover;border:1px solid var(--hairline)}
-  .test-person strong{display:block;font-size:14px}
-  .test-person span{font-size:12.5px;color:var(--steel)}
+    /* ---------- testimonials ---------- */
+    .test-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .test-card{
+      background:var(--charcoal);border:1px solid var(--hairline);border-radius:var(--radius-md);
+      padding:28px;transition:transform .35s var(--ease),border-color .35s;
+    }
+    .test-card:hover{transform:translateY(-5px);border-color:rgba(23,212,146,.35)}
+    .stars{color:var(--amber);font-size:14px;letter-spacing:2px;margin-bottom:16px}
+    .test-card p.quote{color:var(--bone);font-size:15.5px;margin-bottom:22px;font-weight:500}
+    .test-person{display:flex;align-items:center;gap:12px}
+    .test-person img{width:42px;height:42px;border-radius:50%;object-fit:cover;border:1px solid var(--hairline)}
+    .test-person strong{display:block;font-size:14px}
+    .test-person span{font-size:12.5px;color:var(--steel)}
 
-  /* ---------- faq ---------- */
-  .faq-list{max-width:820px;margin:0 auto;border-top:1px solid var(--hairline)}
-  .faq-item{border-bottom:1px solid var(--hairline)}
-  .faq-q{
-    width:100%;display:flex;align-items:center;justify-content:space-between;gap:20px;
-    padding:26px 4px;text-align:left;font-family:'Unbounded',sans-serif;font-weight:600;font-size:16.5px;color:var(--bone);
-  }
-  .faq-q .plus{width:26px;height:26px;border-radius:50%;border:1px solid var(--hairline);flex-shrink:0;position:relative;transition:transform .35s var(--ease),background .35s,border-color .35s}
-  .faq-q .plus::before,.faq-q .plus::after{content:"";position:absolute;background:var(--bone);top:50%;left:50%;transform:translate(-50%,-50%)}
-  .faq-q .plus::before{width:10px;height:1.4px}
-  .faq-q .plus::after{width:1.4px;height:10px;transition:opacity .3s}
-  .faq-item.open .faq-q .plus{background:var(--emerald);border-color:var(--emerald)}
-  .faq-item.open .faq-q .plus::before,.faq-item.open .faq-q .plus::after{background:#04140E}
-  .faq-item.open .faq-q .plus::after{opacity:0}
-  .faq-a{max-height:0;overflow:hidden;transition:max-height .45s var(--ease)}
-  .faq-a p{padding:0 4px 26px;font-size:15px;max-width:680px}
+    /* ---------- faq ---------- */
+    .faq-list{max-width:820px;margin:0 auto;border-top:1px solid var(--hairline)}
+    .faq-item{border-bottom:1px solid var(--hairline)}
+    .faq-q{
+      width:100%;display:flex;align-items:center;justify-content:space-between;gap:20px;
+      padding:26px 4px;text-align:left;font-family:'Unbounded',sans-serif;font-weight:600;font-size:16.5px;color:var(--bone);
+    }
+    .faq-q .plus{width:26px;height:26px;border-radius:50%;border:1px solid var(--hairline);flex-shrink:0;position:relative;transition:transform .35s var(--ease),background .35s,border-color .35s}
+    .faq-q .plus::before,.faq-q .plus::after{content:"";position:absolute;background:var(--bone);top:50%;left:50%;transform:translate(-50%,-50%)}
+    .faq-q .plus::before{width:10px;height:1.4px}
+    .faq-q .plus::after{width:1.4px;height:10px;transition:opacity .3s}
+    .faq-item.open .faq-q .plus{background:var(--emerald);border-color:var(--emerald)}
+    .faq-item.open .faq-q .plus::before,.faq-item.open .faq-q .plus::after{background:#04140E}
+    .faq-item.open .faq-q .plus::after{opacity:0}
+    .faq-a{max-height:0;overflow:hidden;transition:max-height .45s var(--ease)}
+    .faq-a p{padding:0 4px 26px;font-size:15px;max-width:680px}
 
-  /* ---------- final cta ---------- */
-  .final-cta{position:relative;border-radius:var(--radius-lg);overflow:hidden;min-height:420px;display:flex;align-items:center;justify-content:center;text-align:center}
-  .final-cta img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
-  .final-cta::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,11,10,.55),rgba(10,11,10,.88));}
-  .final-cta-inner{position:relative;z-index:2;padding:60px 24px;max-width:640px}
-  .final-cta h2{margin-bottom:16px}
-  .final-cta p{font-size:17px;color:#D3D8CF;margin-bottom:34px}
-  .final-cta .btn-primary{padding:19px 42px;font-size:16px}
+    /* ---------- final cta ---------- */
+    .final-cta{position:relative;border-radius:var(--radius-lg);overflow:hidden;min-height:420px;display:flex;align-items:center;justify-content:center;text-align:center}
+    .final-cta img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+    .final-cta::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,11,10,.55),rgba(10,11,10,.88));}
+    .final-cta-inner{position:relative;z-index:2;padding:60px 24px;max-width:640px}
+    .final-cta h2{margin-bottom:16px}
+    .final-cta p{font-size:17px;color:#D3D8CF;margin-bottom:34px}
+    .final-cta .btn-primary{padding:19px 42px;font-size:16px}
 
-  /* ---------- contact ---------- */
-  .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px}
-  .contact-info-card{background:var(--charcoal);border:1px solid var(--hairline);border-radius:var(--radius-lg);padding:36px}
-  .contact-row{display:flex;gap:16px;align-items:flex-start;padding:18px 0;border-bottom:1px solid var(--hairline)}
-  .contact-row:last-of-type{border-bottom:none}
-  .contact-row .ic{width:42px;height:42px;border-radius:10px;background:var(--emerald-dim);display:flex;align-items:center;justify-content:center;color:var(--emerald);flex-shrink:0}
-  .contact-row strong{display:block;font-size:14px;margin-bottom:3px}
-  .contact-row span,.contact-row a{font-size:14px;color:var(--steel)}
-  .social-row{display:flex;gap:12px;margin-top:26px}
-  .social-btn{
-    width:46px;height:46px;border-radius:50%;border:1px solid var(--hairline);display:flex;align-items:center;justify-content:center;
-    transition:transform .3s var(--ease),background .3s,border-color .3s;
-  }
-  .social-btn:hover{transform:translateY(-4px);background:var(--emerald-dim);border-color:var(--emerald)}
-  .social-btn svg{width:19px;height:19px}
-  .whatsapp-btn{
-    display:flex;align-items:center;justify-content:center;gap:10px;width:100%;margin-top:24px;
-    background:#1EBE5D;color:#04140E;font-weight:700;padding:15px;border-radius:100px;font-size:14.5px;
-    transition:transform .3s var(--ease);
-  }
-  .whatsapp-btn:hover{transform:translateY(-3px)}
-  .contact-form{background:var(--charcoal);border:1px solid var(--hairline);border-radius:var(--radius-lg);padding:36px}
-  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px}
-  .field{display:flex;flex-direction:column;gap:8px;margin-bottom:18px}
-  .field label{font-size:12.5px;font-weight:600;color:var(--steel);text-transform:uppercase;letter-spacing:.05em}
-  .field input,.field textarea,.field select{
-    background:var(--black);border:1px solid var(--hairline);border-radius:var(--radius-sm);
-    padding:14px 16px;font-size:14.5px;color:var(--bone);transition:border-color .3s,box-shadow .3s;
-    resize:vertical;
-  }
-  .field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--emerald);box-shadow:0 0 0 3px var(--emerald-dim)}
-  .field textarea{min-height:120px}
-  .form-note{font-size:12.5px;color:var(--steel);margin-top:14px}
-  .form-success{display:none;align-items:center;gap:12px;background:var(--emerald-dim);border:1px solid rgba(23,212,146,.4);border-radius:var(--radius-sm);padding:16px 18px;font-size:14px;color:var(--bone);margin-top:18px}
-  .form-success.show{display:flex}
+    /* ---------- contact ---------- */
+    .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px}
+    .contact-info-card{background:var(--charcoal);border:1px solid var(--hairline);border-radius:var(--radius-lg);padding:36px}
+    .contact-row{display:flex;gap:16px;align-items:flex-start;padding:18px 0;border-bottom:1px solid var(--hairline)}
+    .contact-row:last-of-type{border-bottom:none}
+    .contact-row .ic{width:42px;height:42px;border-radius:10px;background:var(--emerald-dim);display:flex;align-items:center;justify-content:center;color:var(--emerald);flex-shrink:0}
+    .contact-row strong{display:block;font-size:14px;margin-bottom:3px}
+    .contact-row span,.contact-row a{font-size:14px;color:var(--steel)}
+    .social-row{display:flex;gap:12px;margin-top:26px}
+    .social-btn{
+      width:46px;height:46px;border-radius:50%;border:1px solid var(--hairline);display:flex;align-items:center;justify-content:center;
+      transition:transform .3s var(--ease),background .3s,border-color .3s;
+    }
+    .social-btn:hover{transform:translateY(-4px);background:var(--emerald-dim);border-color:var(--emerald)}
+    .social-btn svg{width:19px;height:19px}
+    .whatsapp-btn{
+      display:flex;align-items:center;justify-content:center;gap:10px;width:100%;margin-top:24px;
+      background:#1EBE5D;color:#04140E;font-weight:700;padding:15px;border-radius:100px;font-size:14.5px;
+      transition:transform .3s var(--ease);
+    }
+    .whatsapp-btn:hover{transform:translateY(-3px)}
+    .contact-form{background:var(--charcoal);border:1px solid var(--hairline);border-radius:var(--radius-lg);padding:36px}
+    .form-row{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px}
+    .field{display:flex;flex-direction:column;gap:8px;margin-bottom:18px}
+    .field label{font-size:12.5px;font-weight:600;color:var(--steel);text-transform:uppercase;letter-spacing:.05em}
+    .field input,.field textarea,.field select{
+      background:var(--black);border:1px solid var(--hairline);border-radius:var(--radius-sm);
+      padding:14px 16px;font-size:14.5px;color:var(--bone);transition:border-color .3s,box-shadow .3s;
+      resize:vertical;
+    }
+    .field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--emerald);box-shadow:0 0 0 3px var(--emerald-dim)}
+    .field textarea{min-height:120px}
+    .form-note{font-size:12.5px;color:var(--steel);margin-top:14px}
+    .form-success{display:none;align-items:center;gap:12px;background:var(--emerald-dim);border:1px solid rgba(23,212,146,.4);border-radius:var(--radius-sm);padding:16px 18px;font-size:14px;color:var(--bone);margin-top:18px}
+    .form-success.show{display:flex}
 
-  /* ---------- footer ---------- */
-  footer{border-top:1px solid var(--hairline);padding:64px 0 32px}
-  .footer-top{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:50px;margin-bottom:56px}
-  .footer-brand p{font-size:14px;max-width:280px;margin:16px 0 24px}
-  .footer-col h4{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--steel);margin-bottom:18px;font-weight:600}
-  .footer-col a{display:block;font-size:14.5px;color:var(--bone);opacity:.8;padding:6px 0;transition:opacity .25s}
-  .footer-col a:hover{opacity:1;color:var(--emerald)}
-  .footer-bottom{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px;padding-top:28px;border-top:1px solid var(--hairline)}
-  .footer-bottom p{font-size:13px}
-  .footer-social{display:flex;gap:10px}
+    /* ---------- footer ---------- */
+    footer{border-top:1px solid var(--hairline);padding:64px 0 32px}
+    .footer-top{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:50px;margin-bottom:56px}
+    .footer-brand p{font-size:14px;max-width:280px;margin:16px 0 24px}
+    .footer-col h4{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--steel);margin-bottom:18px;font-weight:600}
+    .footer-col a{display:block;font-size:14.5px;color:var(--bone);opacity:.8;padding:6px 0;transition:opacity .25s}
+    .footer-col a:hover{opacity:1;color:var(--emerald)}
+    .footer-bottom{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px;padding-top:28px;border-top:1px solid var(--hairline)}
+    .footer-bottom p{font-size:13px}
+    .footer-social{display:flex;gap:10px}
 
-  /* ---------- utils ---------- */
-  .skip-link{position:absolute;left:-999px;top:0;background:var(--emerald);color:#04140E;padding:12px 18px;z-index:9999;font-weight:700;border-radius:0 0 10px 0}
-  .skip-link:focus{left:0}
-  :focus-visible{outline:2px solid var(--emerald);outline-offset:3px}
+    /* ---------- utils ---------- */
+    .skip-link{position:absolute;left:-999px;top:0;background:var(--emerald);color:#04140E;padding:12px 18px;z-index:9999;font-weight:700;border-radius:0 0 10px 0}
+    .skip-link:focus{left:0}
+    :focus-visible{outline:2px solid var(--emerald);outline-offset:3px}
 
-  /* ---------- responsive ---------- */
-  @media (max-width:1000px){
-    .why-grid{grid-template-columns:repeat(2,1fr)}
-    .programs-grid{grid-template-columns:1fr}
-    .program-card{min-height:auto}
-    .timeline{grid-template-columns:repeat(2,1fr);row-gap:44px}
-    .timeline::before{display:none}
-    .about{grid-template-columns:1fr;gap:40px}
-    .about-media{max-width:420px;margin:0 auto}
-    .test-grid{grid-template-columns:1fr 1fr}
-    .contact-grid{grid-template-columns:1fr}
-    .footer-top{grid-template-columns:1fr 1fr}
-  }
-  @media (max-width:720px){
-    .nav-links,.nav-cta .btn-ghost{display:none}
-    .burger{display:flex}
-    .hero-content{padding-bottom:44px}
-    .hero-stats{gap:0}
-    .hero-stats div{padding-right:20px;margin-right:20px}
-    .why-grid{grid-template-columns:1fr}
-    .test-grid{grid-template-columns:1fr}
-    .timeline{grid-template-columns:1fr}
-    .form-row{grid-template-columns:1fr}
-    .footer-top{grid-template-columns:1fr;gap:36px}
-    .footer-bottom{flex-direction:column;align-items:flex-start}
-    .guarantee{padding:44px 24px}
-    section .wrap{padding:0 20px}
-  }
-</style>
-</head>
-<body>
-<a href="#main" class="skip-link">Skip to content</a>
-<div id="loadbar"></div>
+    /* ---------- responsive ---------- */
+    @media (max-width:1000px){
+      .why-grid{grid-template-columns:repeat(2,1fr)}
+      .programs-grid{grid-template-columns:1fr}
+      .program-card{min-height:auto}
+      .timeline{grid-template-columns:repeat(2,1fr);row-gap:44px}
+      .timeline::before{display:none}
+      .about{grid-template-columns:1fr;gap:40px}
+      .about-media{max-width:420px;margin:0 auto}
+      .test-grid{grid-template-columns:1fr 1fr}
+      .contact-grid{grid-template-columns:1fr}
+      .footer-top{grid-template-columns:1fr 1fr}
+    }
+    @media (max-width:720px){
+      .nav-links,.nav-cta .btn-ghost{display:none}
+      .burger{display:flex}
+      .hero-content{padding-bottom:44px}
+      .hero-stats{gap:0}
+      .hero-stats div{padding-right:20px;margin-right:20px}
+      .why-grid{grid-template-columns:1fr}
+      .test-grid{grid-template-columns:1fr}
+      .timeline{grid-template-columns:1fr}
+      .form-row{grid-template-columns:1fr}
+      .footer-top{grid-template-columns:1fr;gap:36px}
+      .footer-bottom{flex-direction:column;align-items:flex-start}
+      .guarantee{padding:44px 24px}
+      section .wrap{padding:0 20px}
+    }
+  </style>
+  </head>
+  <body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <div id="loadbar"></div>
 
-<!-- ================= NAV ================= -->
-<header id="siteHeader">
-  <div class="wrap">
-    <nav aria-label="Primary">
-      <a href="#home" class="logo">
-        <span class="mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none"><path d="M3 12h3M18 12h3M6 7v10M18 7v10M6 12h12" stroke="#04140E" stroke-width="2.4" stroke-linecap="round"/></svg>
-        </span>
-        <span>QURAIB<small>PERSONAL&nbsp;TRAINER</small></span>
-      </a>
-      <ul class="nav-links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#programs">Programs</a></li>
-        <li><a href="#testimonials">Testimonials</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-      <div class="nav-cta">
-        <a href="#contact" class="btn btn-ghost btn-sm">Book Free Call</a>
-        <button class="burger" id="burgerBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobilePanel">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
-    </nav>
+  <!-- ================= NAV ================= -->
+  <header id="siteHeader">
+    <div class="wrap">
+      <nav aria-label="Primary">
+        <a href="#home" class="logo">
+          <span class="mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M3 12h3M18 12h3M6 7v10M18 7v10M6 12h12" stroke="#04140E" stroke-width="2.4" stroke-linecap="round"/></svg>
+          </span>
+          <span>QURAIB<small>PERSONAL&nbsp;TRAINER</small></span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a href="#contact" class="btn btn-ghost btn-sm">Book Free Call</a>
+          <button class="burger" id="burgerBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobilePanel">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <div class="mobile-panel" id="mobilePanel">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#programs">Programs</a>
+    <a href="#testimonials">Testimonials</a>
+    <a href="#contact">Contact</a>
+    <a href="#contact" class="btn btn-primary">Book Your FREE Consultation</a>
   </div>
-</header>
 
-<div class="mobile-panel" id="mobilePanel">
-  <a href="#home">Home</a>
-  <a href="#about">About</a>
-  <a href="#programs">Programs</a>
-  <a href="#testimonials">Testimonials</a>
-  <a href="#contact">Contact</a>
-  <a href="#contact" class="btn btn-primary">Book Your FREE Consultation</a>
-</div>
+  <!-- signature rail -->
+  <div class="rail" aria-hidden="true">
+    <span class="set-tag" id="railTag">SET 01 — TRAIN</span>
+    <span class="stem"></span>
+  </div>
 
-<!-- signature rail -->
-<div class="rail" aria-hidden="true">
-  <span class="set-tag" id="railTag">SET 01 — TRAIN</span>
-  <span class="stem"></span>
-</div>
+  <main id="main">
 
-<main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <img src="https://images.unsplash.com/photo-1556817411-92f5ec899a55?auto=format&fit=crop&w=2000&q=80" alt="Personal trainer coaching a client through a strength training session in a premium gym">
+      </div>
+      <div class="hero-content">
+        <div class="wrap">
+          <div class="hero-inner">
+            <span class="eyebrow">Go GYM Dubai · Al Qusais</span>
+            <h1>Transform Your Body with <em>Quraib</em></h1>
+            <div class="subhead">
+              <span>Certified Personal Trainer</span><span class="dot">•</span>
+              <span>Gym Coach at Go GYM Dubai</span><span class="dot">•</span>
+              <span>Private 1-on-1 Online Coaching</span>
+            </div>
+            <p class="desc">Whether your goal is weight loss, lean muscle building, or athletic performance, I'll create a personalized program designed specifically for you and support you every step of the way.</p>
+            <div class="hero-ctas">
+              <a href="#contact" class="btn btn-primary">Book Your FREE Consultation</a>
+              <a href="#programs" class="btn btn-ghost">View Programs</a>
+            </div>
+            <div class="hero-stats">
+              <div><strong>1&nbsp;-&nbsp;on&nbsp;-&nbsp;1</strong><span>Private Coaching</span></div>
+              <div><strong>Online</strong><span>Anywhere, Anytime</span></div>
+              <div><strong>Certified</strong><span>Personal Trainer</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <!-- ================= HERO ================= -->
-  <section class="hero" id="home">
-    <div class="hero-bg">
-      <img src="https://images.unsplash.com/photo-1556817411-92f5ec899a55?auto=format&fit=crop&w=2000&q=80" alt="Personal trainer coaching a client through a strength training session in a premium gym">
-    </div>
-    <div class="hero-content">
+    <!-- ================= WHY CHOOSE ================= -->
+    <section class="section" id="why">
       <div class="wrap">
-        <div class="hero-inner">
-          <span class="eyebrow">Go GYM Dubai · Al Qusais</span>
-          <h1>Transform Your Body with <em>Quraib</em></h1>
-          <div class="subhead">
-            <span>Certified Personal Trainer</span><span class="dot">•</span>
-            <span>Gym Coach at Go GYM Dubai</span><span class="dot">•</span>
-            <span>Private 1-on-1 Online Coaching</span>
+        <div class="section-head reveal">
+          <span class="eyebrow">Why Quraib</span>
+          <h2 style="margin-top:14px">Coaching built around you, not a template</h2>
+          <p>Every part of the program — training, nutrition, and check-ins — is shaped around your goals, schedule, and starting point.</p>
+        </div>
+        <div class="why-grid">
+          <div class="why-card reveal">
+            <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-5M21 12c0 5-4 8-9 9-5-1-9-4-9-9V6l9-4 9 4v6z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3>Certified Coach</h3>
+            <p>Trained and certified to build safe, effective programs for every fitness level.</p>
           </div>
-          <p class="desc">Whether your goal is weight loss, lean muscle building, or athletic performance, I'll create a personalized program designed specifically for you and support you every step of the way.</p>
-          <div class="hero-ctas">
-            <a href="#contact" class="btn btn-primary">Book Your FREE Consultation</a>
-            <a href="#programs" class="btn btn-ghost">View Programs</a>
+          <div class="why-card reveal">
+            <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M17 21v-2a4 4 0 00-4-4H7a4 4 0 00-4 4v2M10 11a4 4 0 100-8 4 4 0 000 8zM23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3>Personalized 1-on-1 Coaching</h3>
+            <p>A program written for your body and your goals — never a generic plan.</p>
           </div>
-          <div class="hero-stats">
-            <div><strong>1&nbsp;-&nbsp;on&nbsp;-&nbsp;1</strong><span>Private Coaching</span></div>
-            <div><strong>Online</strong><span>Anywhere, Anytime</span></div>
-            <div><strong>Certified</strong><span>Personal Trainer</span></div>
+          <div class="why-card reveal">
+            <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+            <h3>Online Training Anywhere</h3>
+            <p>Train from your home gym, hotel, or Go GYM Dubai — fully coached, remotely.</p>
+          </div>
+          <div class="why-card reveal">
+            <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 3v18h18M7 15l4-5 3 3 5-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3>Customized Nutrition Guidance</h3>
+            <p>Meal structure built around your lifestyle — not a copy-paste macro sheet.</p>
+          </div>
+          <div class="why-card reveal">
+            <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 17l6-6 4 4 8-8M21 7v6h-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3>Progress Tracking</h3>
+            <p>Structured check-ins and metrics so every week shows measurable progress.</p>
+          </div>
+          <div class="why-card reveal">
+            <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M20.8 4.6a5.5 5.5 0 00-7.8 0L12 5.6l-1-1a5.5 5.5 0 10-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 000-7.8z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+            <h3>Accountability &amp; Support</h3>
+            <p>Direct access to your coach whenever motivation dips or questions come up.</p>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ================= WHY CHOOSE ================= -->
-  <section class="section" id="why">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">Why Quraib</span>
-        <h2 style="margin-top:14px">Coaching built around you, not a template</h2>
-        <p>Every part of the program — training, nutrition, and check-ins — is shaped around your goals, schedule, and starting point.</p>
+    <!-- ================= PROGRAMS ================= -->
+    <section class="section" id="programs">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Training Programs</span>
+          <h2 style="margin-top:14px">Pick the goal. Quraib builds the plan.</h2>
+          <p>Three coaching tracks, each fully customized to your assessment, equipment, and timeline.</p>
+        </div>
+        <div class="programs-grid">
+          <article class="program-card reveal">
+            <div class="program-media">
+              <span class="program-tag">01 / FAT LOSS</span>
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAiBcaeAhQ4dyRdRAn4QhsxtCb08QiVmnubmp9eFNKf2okIaFd8RHJrrk&s=10" alt="Client performing a battle-rope conditioning exercise as part of a fat-loss program">
+            </div>
+            <div class="program-body">
+              <h3>Weight Loss Program</h3>
+              <p>Burn fat efficiently through customized workouts, nutrition guidance, and weekly coaching.</p>
+              <a href="#contact" class="program-link">Start this program <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+          </article>
+          <article class="program-card reveal">
+            <div class="program-media">
+              <span class="program-tag">02 / STRENGTH</span>
+              <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=1200&q=80" alt="Athlete carrying a dumbbell during a lean muscle building strength session">
+            </div>
+            <div class="program-body">
+              <h3>Lean Muscle Building</h3>
+              <p>Build strength and muscle with progressive training and structured meal plans.</p>
+              <a href="#contact" class="program-link">Start this program <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+          </article>
+          <article class="program-card reveal">
+            <div class="program-media">
+              <span class="program-tag">03 / PERFORMANCE</span>
+              <img src="https://images.unsplash.com/photo-1519311965067-36d3e5f33d39?auto=format&fit=crop&w=1200&q=80" alt="Coach and athlete celebrating after an athletic performance training session">
+            </div>
+            <div class="program-body">
+              <h3>Athletic Performance</h3>
+              <p>Improve speed, endurance, power, mobility, and overall athletic performance.</p>
+              <a href="#contact" class="program-link">Start this program <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+          </article>
+        </div>
       </div>
-      <div class="why-grid">
-        <div class="why-card reveal">
-          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-5M21 12c0 5-4 8-9 9-5-1-9-4-9-9V6l9-4 9 4v6z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-          <h3>Certified Coach</h3>
-          <p>Trained and certified to build safe, effective programs for every fitness level.</p>
-        </div>
-        <div class="why-card reveal">
-          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M17 21v-2a4 4 0 00-4-4H7a4 4 0 00-4 4v2M10 11a4 4 0 100-8 4 4 0 000 8zM23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-          <h3>Personalized 1-on-1 Coaching</h3>
-          <p>A program written for your body and your goals — never a generic plan.</p>
-        </div>
-        <div class="why-card reveal">
-          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
-          <h3>Online Training Anywhere</h3>
-          <p>Train from your home gym, hotel, or Go GYM Dubai — fully coached, remotely.</p>
-        </div>
-        <div class="why-card reveal">
-          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 3v18h18M7 15l4-5 3 3 5-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-          <h3>Customized Nutrition Guidance</h3>
-          <p>Meal structure built around your lifestyle — not a copy-paste macro sheet.</p>
-        </div>
-        <div class="why-card reveal">
-          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 17l6-6 4 4 8-8M21 7v6h-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-          <h3>Progress Tracking</h3>
-          <p>Structured check-ins and metrics so every week shows measurable progress.</p>
-        </div>
-        <div class="why-card reveal">
-          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M20.8 4.6a5.5 5.5 0 00-7.8 0L12 5.6l-1-1a5.5 5.5 0 10-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 000-7.8z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
-          <h3>Accountability &amp; Support</h3>
-          <p>Direct access to your coach whenever motivation dips or questions come up.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ================= PROGRAMS ================= -->
-  <section class="section" id="programs">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">Training Programs</span>
-        <h2 style="margin-top:14px">Pick the goal. Quraib builds the plan.</h2>
-        <p>Three coaching tracks, each fully customized to your assessment, equipment, and timeline.</p>
+    <!-- ================= HOW IT WORKS ================= -->
+    <section class="section" id="how">
+      <div class="wrap">
+        <div class="section-head center reveal" style="margin-left:auto;margin-right:auto">
+          <span class="eyebrow" style="justify-content:center">The Program</span>
+          <h2 style="margin-top:14px">How it works</h2>
+          <p style="margin:0 auto">Four sets, one outcome — a plan built for you and coached all the way through.</p>
+        </div>
+        <div class="timeline">
+          <div class="step reveal">
+            <span class="set"><b>01</b>SET</span>
+            <h3>Book Your FREE Consultation</h3>
+            <p>We talk through your goals, schedule, and training history.</p>
+          </div>
+          <div class="step reveal">
+            <span class="set"><b>02</b>SET</span>
+            <h3>Fitness Assessment</h3>
+            <p>Baseline strength, mobility, and conditioning are evaluated.</p>
+          </div>
+          <div class="step reveal">
+            <span class="set"><b>03</b>SET</span>
+            <h3>Receive Your Personalized Plan</h3>
+            <p>A training and nutrition strategy built specifically for you.</p>
+          </div>
+          <div class="step reveal">
+            <span class="set"><b>04</b>SET</span>
+            <h3>Achieve Your Results</h3>
+            <p>Weekly coaching, check-ins, and adjustments keep you progressing.</p>
+          </div>
+        </div>
       </div>
-      <div class="programs-grid">
-        <article class="program-card reveal">
-          <div class="program-media">
-            <span class="program-tag">01 / FAT LOSS</span>
-            <img src="Battle Rope.jpg" alt="Client performing a battle-rope conditioning exercise as part of a fat-loss program">
-          </div>
-          <div class="program-body">
-            <h3>Weight Loss Program</h3>
-            <p>Burn fat efficiently through customized workouts, nutrition guidance, and weekly coaching.</p>
-            <a href="#contact" class="program-link">Start this program <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          </div>
-        </article>
-        <article class="program-card reveal">
-          <div class="program-media">
-            <span class="program-tag">02 / STRENGTH</span>
-            <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=1200&q=80" alt="Athlete carrying a dumbbell during a lean muscle building strength session">
-          </div>
-          <div class="program-body">
-            <h3>Lean Muscle Building</h3>
-            <p>Build strength and muscle with progressive training and structured meal plans.</p>
-            <a href="#contact" class="program-link">Start this program <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          </div>
-        </article>
-        <article class="program-card reveal">
-          <div class="program-media">
-            <span class="program-tag">03 / PERFORMANCE</span>
-            <img src="https://images.unsplash.com/photo-1519311965067-36d3e5f33d39?auto=format&fit=crop&w=1200&q=80" alt="Coach and athlete celebrating after an athletic performance training session">
-          </div>
-          <div class="program-body">
-            <h3>Athletic Performance</h3>
-            <p>Improve speed, endurance, power, mobility, and overall athletic performance.</p>
-            <a href="#contact" class="program-link">Start this program <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ================= HOW IT WORKS ================= -->
-  <section class="section" id="how">
-    <div class="wrap">
-      <div class="section-head center reveal" style="margin-left:auto;margin-right:auto">
-        <span class="eyebrow" style="justify-content:center">The Program</span>
-        <h2 style="margin-top:14px">How it works</h2>
-        <p style="margin:0 auto">Four sets, one outcome — a plan built for you and coached all the way through.</p>
-      </div>
-      <div class="timeline">
-        <div class="step reveal">
-          <span class="set"><b>01</b>SET</span>
-          <h3>Book Your FREE Consultation</h3>
-          <p>We talk through your goals, schedule, and training history.</p>
-        </div>
-        <div class="step reveal">
-          <span class="set"><b>02</b>SET</span>
-          <h3>Fitness Assessment</h3>
-          <p>Baseline strength, mobility, and conditioning are evaluated.</p>
-        </div>
-        <div class="step reveal">
-          <span class="set"><b>03</b>SET</span>
-          <h3>Receive Your Personalized Plan</h3>
-          <p>A training and nutrition strategy built specifically for you.</p>
-        </div>
-        <div class="step reveal">
-          <span class="set"><b>04</b>SET</span>
-          <h3>Achieve Your Results</h3>
-          <p>Weekly coaching, check-ins, and adjustments keep you progressing.</p>
+    <!-- ================= ABOUT ================= -->
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="about">
+          <div class="about-media reveal">
+            <img src="https://images.unsplash.com/photo-1611672585731-fa10603fb9e0?auto=format&fit=crop&w=1000&q=80" alt="Quraib, certified personal trainer, in the gym">
+            <div class="about-badge">
+              <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-5M21 12c0 5-4 8-9 9-5-1-9-4-9-9V6l9-4 9 4v6z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+              <div><strong>Certified Personal Trainer</strong><span>Gym Coach · Go GYM Dubai, Al Qusais</span></div>
+            </div>
+          </div>
+          <div class="about-text reveal">
+            <span class="eyebrow">About Quraib</span>
+            <h2 style="margin-top:14px">Coaching that meets you where you are</h2>
+            <p>Hi, I'm Quraib, a Certified Personal Trainer and currently a Gym Coach at Go GYM Dubai, Al Qusais. I specialize in helping clients transform their bodies through personalized one-on-one online coaching.</p>
+            <p>Every client receives a customized training and nutrition strategy based on their individual goals, fitness level, and lifestyle — built to fit your life, not the other way around.</p>
+            <div class="about-tags">
+              <span>Weight Loss</span><span>Muscle Building</span><span>Athletic Performance</span><span>Nutrition Coaching</span><span>Online Coaching</span>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ================= ABOUT ================= -->
-  <section class="section" id="about">
-    <div class="wrap">
-      <div class="about">
-        <div class="about-media reveal">
-          <img src="https://images.unsplash.com/photo-1611672585731-fa10603fb9e0?auto=format&fit=crop&w=1000&q=80" alt="Quraib, certified personal trainer, in the gym">
-          <div class="about-badge">
-            <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-5M21 12c0 5-4 8-9 9-5-1-9-4-9-9V6l9-4 9 4v6z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-            <div><strong>Certified Personal Trainer</strong><span>Gym Coach · Go GYM Dubai, Al Qusais</span></div>
-          </div>
-        </div>
-        <div class="about-text reveal">
-          <span class="eyebrow">About Quraib</span>
-          <h2 style="margin-top:14px">Coaching that meets you where you are</h2>
-          <p>Hi, I'm Quraib, a Certified Personal Trainer and currently a Gym Coach at Go GYM Dubai, Al Qusais. I specialize in helping clients transform their bodies through personalized one-on-one online coaching.</p>
-          <p>Every client receives a customized training and nutrition strategy based on their individual goals, fitness level, and lifestyle — built to fit your life, not the other way around.</p>
-          <div class="about-tags">
-            <span>Weight Loss</span><span>Muscle Building</span><span>Athletic Performance</span><span>Nutrition Coaching</span><span>Online Coaching</span>
+    <!-- ================= GUARANTEE ================= -->
+    <section class="section" id="guarantee">
+      <div class="wrap">
+        <div class="guarantee reveal">
+          <div class="guarantee-inner">
+            <span class="eyebrow" style="justify-content:center">Success Guarantee</span>
+            <h2 style="margin-top:18px">Your Commitment + My Coaching = Results</h2>
+            <p class="lead">I am committed to helping every client achieve measurable progress through personalized coaching, consistent accountability, and evidence-based training methods.</p>
+            <p class="note">Dedicated coaching designed to maximize your chances of achieving outstanding results when you consistently follow the program.</p>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ================= GUARANTEE ================= -->
-  <section class="section" id="guarantee">
-    <div class="wrap">
-      <div class="guarantee reveal">
-        <div class="guarantee-inner">
-          <span class="eyebrow" style="justify-content:center">Success Guarantee</span>
-          <h2 style="margin-top:18px">Your Commitment + My Coaching = Results</h2>
-          <p class="lead">I am committed to helping every client achieve measurable progress through personalized coaching, consistent accountability, and evidence-based training methods.</p>
-          <p class="note">Dedicated coaching designed to maximize your chances of achieving outstanding results when you consistently follow the program.</p>
+    <!-- ================= TESTIMONIALS ================= -->
+    <section class="section" id="testimonials">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Testimonials</span>
+          <h2 style="margin-top:14px">Real clients, real progress</h2>
+          <p>A few words from people Quraib has coached through their transformations.</p>
+        </div>
+        <div class="test-grid">
+          <div class="test-card reveal">
+            <div class="stars">★★★★★</div>
+            <p class="quote">"Best coach I've ever worked with."</p>
+            <div class="test-person">
+              <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="" loading="lazy">
+              <div><strong>Ahmed K.</strong><span>Weight Loss Client</span></div>
+            </div>
+          </div>
+          <div class="test-card reveal">
+            <div class="stars">★★★★★</div>
+            <p class="quote">"My strength improved dramatically."</p>
+            <div class="test-person">
+              <img src="https://randomuser.me/api/portraits/men/54.jpg" alt="" loading="lazy">
+              <div><strong>James O.</strong><span>Muscle Building Client</span></div>
+            </div>
+          </div>
+          <div class="test-card reveal">
+            <div class="stars">★★★★★</div>
+            <p class="quote">"Quraib's programming took my deadlift to a new level."</p>
+            <div class="test-person">
+              <div><strong>Fatima R.</strong><span>Athletic Performance Client</span></div>
+            </div>
+          </div>
+          <div class="test-card reveal">
+            <div class="stars">★★★★★</div>
+            <p class="quote">"The online coaching felt more personal than any gym."</p>
+            <div class="test-person">
+              <div><strong>David L.</strong><span>Online Coaching Client</span></div>
+            </div>
+          </div>
+          <div class="test-card reveal">
+            <div class="stars">★★★★★</div>
+            <p class="quote">"Finally a plan that fit my crazy work schedule."</p>
+            <div class="test-person">
+              <div><strong>Priya N.</strong><span>Weight Loss Client</span></div>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ================= TESTIMONIALS ================= -->
-  <section class="section" id="testimonials">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">Testimonials</span>
-        <h2 style="margin-top:14px">Real clients, real progress</h2>
-        <p>A few words from people Quraib has coached through their transformations.</p>
-      </div>
-      <div class="test-grid">
-        <div class="test-card reveal">
-          <div class="stars">★★★★★</div>
-          <p class="quote">"Best coach I've ever worked with."</p>
-          <div class="test-person">
-            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="" loading="lazy">
-            <div><strong>Ahmed K.</strong><span>Weight Loss Client</span></div>
-          </div>
+    <!-- ================= FAQ ================= -->
+    <section class="section" id="faq">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow" style="justify-content:center">FAQ</span>
+          <h2 style="margin-top:14px">Frequently asked questions</h2>
         </div>
-        <div class="test-card reveal">
-          <div class="stars">★★★★★</div>
-          <p class="quote">"My strength improved dramatically."</p>
-          <div class="test-person">
-            <img src="https://randomuser.me/api/portraits/men/54.jpg" alt="" loading="lazy">
-            <div><strong>James O.</strong><span>Muscle Building Client</span></div>
+        <div class="faq-list reveal">
+          <div class="faq-item open">
+            <button class="faq-q" aria-expanded="true">Is online coaching effective?<span class="plus"></span></button>
+            <div class="faq-a"><p>Yes. With a personalized plan, regular check-ins, and clear accountability, online coaching delivers the same structure and results as in-person training — with the flexibility to train anywhere.</p></div>
           </div>
-        </div>
-        <div class="test-card reveal">
-          <div class="stars">★★★★★</div>
-          <p class="quote">"Quraib's programming took my deadlift to a new level."</p>
-          <div class="test-person">
-            <div><strong>Fatima R.</strong><span>Athletic Performance Client</span></div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">Do beginners join?<span class="plus"></span></button>
+            <div class="faq-a"><p>Absolutely. Every program starts with a fitness assessment, so whether you're brand new or advanced, your plan is built around your current level and progresses at the right pace.</p></div>
           </div>
-        </div>
-        <div class="test-card reveal">
-          <div class="stars">★★★★★</div>
-          <p class="quote">"The online coaching felt more personal than any gym."</p>
-          <div class="test-person">
-            <div><strong>David L.</strong><span>Online Coaching Client</span></div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">Do I receive a nutrition plan?<span class="plus"></span></button>
+            <div class="faq-a"><p>Yes, every coaching package includes customized nutrition guidance designed around your goals, preferences, and daily routine.</p></div>
           </div>
-        </div>
-        <div class="test-card reveal">
-          <div class="stars">★★★★★</div>
-          <p class="quote">"Finally a plan that fit my crazy work schedule."</p>
-          <div class="test-person">
-            <div><strong>Priya N.</strong><span>Weight Loss Client</span></div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">How often do we communicate?<span class="plus"></span></button>
+            <div class="faq-a"><p>You'll have weekly check-ins to review progress, plus direct access to Quraib in between sessions for questions, form checks, and adjustments.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">How do I get started?<span class="plus"></span></button>
+            <div class="faq-a"><p>Book your free consultation using the form below. We'll discuss your goals, complete a fitness assessment, and build your personalized plan from there.</p></div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ================= FAQ ================= -->
-  <section class="section" id="faq">
-    <div class="wrap">
-      <div class="section-head center reveal">
-        <span class="eyebrow" style="justify-content:center">FAQ</span>
-        <h2 style="margin-top:14px">Frequently asked questions</h2>
-      </div>
-      <div class="faq-list reveal">
-        <div class="faq-item open">
-          <button class="faq-q" aria-expanded="true">Is online coaching effective?<span class="plus"></span></button>
-          <div class="faq-a"><p>Yes. With a personalized plan, regular check-ins, and clear accountability, online coaching delivers the same structure and results as in-person training — with the flexibility to train anywhere.</p></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" aria-expanded="false">Do beginners join?<span class="plus"></span></button>
-          <div class="faq-a"><p>Absolutely. Every program starts with a fitness assessment, so whether you're brand new or advanced, your plan is built around your current level and progresses at the right pace.</p></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" aria-expanded="false">Do I receive a nutrition plan?<span class="plus"></span></button>
-          <div class="faq-a"><p>Yes, every coaching package includes customized nutrition guidance designed around your goals, preferences, and daily routine.</p></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" aria-expanded="false">How often do we communicate?<span class="plus"></span></button>
-          <div class="faq-a"><p>You'll have weekly check-ins to review progress, plus direct access to Quraib in between sessions for questions, form checks, and adjustments.</p></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" aria-expanded="false">How do I get started?<span class="plus"></span></button>
-          <div class="faq-a"><p>Book your free consultation using the form below. We'll discuss your goals, complete a fitness assessment, and build your personalized plan from there.</p></div>
+    <!-- ================= FINAL CTA ================= -->
+    <section class="section" id="final-cta-section">
+      <div class="wrap">
+            <span class="eyebrow" style="justify-content:center">Start Today</span>
+            <h2 style="margin-top:16px">Ready to Transform Your Body?</h2>
+            <p>Book your FREE one-on-one consultation today and discover the right training plan for your goals.</p>
+            <a href="#contact" class="btn btn-primary">Book Your FREE Call</a>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ================= FINAL CTA ================= -->
-  <section class="section" id="final-cta-section">
-    <div class="wrap">
-          <span class="eyebrow" style="justify-content:center">Start Today</span>
+    <!-- ================= CONTACT ================= -->
+    <section class="section" id="contact">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="final-cta-inner"></div>
+                <span class="eyebrow" style="justify-content:center">Start Today</span>
           <h2 style="margin-top:16px">Ready to Transform Your Body?</h2>
           <p>Book your FREE one-on-one consultation today and discover the right training plan for your goals.</p>
           <a href="#contact" class="btn btn-primary">Book Your FREE Call</a>
@@ -728,232 +742,223 @@
       </div>
     </div>
   </section>
-
-  <!-- ================= CONTACT ================= -->
-  <section class="section" id="contact">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">Contact</span>
-        <h2 style="margin-top:14px">Let's build your plan</h2>
-        <p>Reach out directly or send a message — Quraib usually replies within one business day.</p>
-      </div>
-      <div class="contact-grid">
-        <div class="reveal">
-          <div class="contact-info-card">
-            <div class="contact-row">
-              <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 5h16v14H4V5z" stroke="currentColor" stroke-width="1.8"/><path d="M4 6l8 7 8-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
-              <div><strong>Email</strong><a href="mailto:coach.quraib@gogymdubai.com">coach.quraib@gogymdubai.com</a></div>
-            </div>
-            <div class="contact-row">
-              <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3-8.7A2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.3 1.8.6 2.7a2 2 0 01-.5 2.1L8 9.6a16 16 0 006 6l1.1-1.2a2 2 0 012.1-.5c.9.3 1.8.5 2.7.6a2 2 0 011.7 2.4z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
-              <div><strong>Phone</strong><a href="tel:+971500000000">+971 50 000 0000</a></div>
-            </div>
-            <div class="contact-row">
-              <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M21 10c0 6.5-9 12-9 12S3 16.5 3 10a9 9 0 1118 0z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="1.8"/></svg></div>
-              <div><strong>Location</strong><span>Go GYM Dubai — Al Qusais, Dubai, UAE</span></div>
-            </div>
-            <a href="https://wa.me/971500000000" target="_blank" rel="noopener" class="whatsapp-btn">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.6.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.2-.5.1-.2 0-.4 0-.5-.1-.1-.6-1.5-.8-2-.2-.5-.4-.5-.6-.5h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 2-1.4.2-.7.2-1.2.1-1.4-.1-.1-.3-.2-.5-.3z"/><path d="M12 2a10 10 0 00-8.5 15.2L2 22l4.9-1.5A10 10 0 1012 2zm0 18.2a8.1 8.1 0 01-4.2-1.1l-.3-.2-3 .9.9-2.9-.2-.3A8.2 8.2 0 1112 20.2z"/></svg>
-              Message on WhatsApp
-            </a>
-            <div class="social-row">
-              <a class="social-btn" href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
-                <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.7"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg>
+        <div class="contact-grid">
+          <div class="reveal">
+            <div class="contact-info-card">
+              <div class="contact-row">
+                <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 5h16v14H4V5z" stroke="currentColor" stroke-width="1.8"/><path d="M4 6l8 7 8-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+                <div><strong>Email</strong><a href="mailto:coach.quraib@gogymdubai.com">coach.quraib@gogymdubai.com</a></div>
+              </div>
+              <div class="contact-row">
+                <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3-8.7A2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.3 1.8.6 2.7a2 2 0 01-.5 2.1L8 9.6a16 16 0 006 6l1.1-1.2a2 2 0 012.1-.5c.9.3 1.8.5 2.7.6a2 2 0 011.7 2.4z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+                <div><strong>Phone</strong><a href="tel:+971500000000">+971 50 000 0000</a></div>
+              </div>
+              <div class="contact-row">
+                <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M21 10c0 6.5-9 12-9 12S3 16.5 3 10a9 9 0 1118 0z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="1.8"/></svg></div>
+                <div><strong>Location</strong><span>Go GYM Dubai — Al Qusais, Dubai, UAE</span></div>
+              </div>
+              <a href="https://wa.me/971500000000" target="_blank" rel="noopener" class="whatsapp-btn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.6.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.2-.5.1-.2 0-.4 0-.5-.1-.1-.6-1.5-.8-2-.2-.5-.4-.5-.6-.5h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 2-1.4.2-.7.2-1.2.1-1.4-.1-.1-.3-.2-.5-.3z"/><path d="M12 2a10 10 0 00-8.5 15.2L2 22l4.9-1.5A10 10 0 1012 2zm0 18.2a8.1 8.1 0 01-4.2-1.1l-.3-.2-3 .9.9-2.9-.2-.3A8.2 8.2 0 1112 20.2z"/></svg>
+                Message on WhatsApp
               </a>
-              <a class="social-btn" href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
-                <svg viewBox="0 0 24 24" fill="none"><path d="M14 9V6.5c0-.8.6-1.5 1.5-1.5H17V2h-2.5A4.5 4.5 0 0010 6.5V9H7v3h3v10h4V12h2.8l.7-3H14z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
-              </a>
-              <a class="social-btn" href="https://tiktok.com" target="_blank" rel="noopener" aria-label="TikTok">
-                <svg viewBox="0 0 24 24" fill="none"><path d="M16 3c.3 2 1.7 3.6 4 4v3c-1.5 0-2.9-.5-4-1.3v6.6a5.7 5.7 0 11-5.7-5.7c.3 0 .6 0 .9.1v3.1a2.6 2.6 0 102.1 2.5V3H16z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
-              </a>
+              <div class="social-row">
+                <a class="social-btn" href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+                  <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.7"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg>
+                </a>
+                <a class="social-btn" href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M14 9V6.5c0-.8.6-1.5 1.5-1.5H17V2h-2.5A4.5 4.5 0 0010 6.5V9H7v3h3v10h4V12h2.8l.7-3H14z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+                </a>
+                <a class="social-btn" href="https://tiktok.com" target="_blank" rel="noopener" aria-label="TikTok">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M16 3c.3 2 1.7 3.6 4 4v3c-1.5 0-2.9-.5-4-1.3v6.6a5.7 5.7 0 11-5.7-5.7c.3 0 .6 0 .9.1v3.1a2.6 2.6 0 102.1 2.5V3H16z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
             </div>
           </div>
-        </div>
-        <div class="reveal">
-          <form class="contact-form" id="contactForm" novalidate>
-            <div class="form-row">
-              <div class="field">
-                <label for="fname">Full name</label>
-                <input id="fname" name="name" type="text" placeholder="Your name" required>
+          <div class="reveal">
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="field">
+                  <label for="fname">Full name</label>
+                  <input id="fname" name="name" type="text" placeholder="Your name" required>
+                </div>
+                <div class="field">
+                  <label for="fphone">Phone number</label>
+                  <input id="fphone" name="phone" type="tel" placeholder="+971 5X XXX XXXX" required>
+                </div>
               </div>
               <div class="field">
-                <label for="fphone">Phone number</label>
-                <input id="fphone" name="phone" type="tel" placeholder="+971 5X XXX XXXX" required>
+                <label for="femail">Email</label>
+                <input id="femail" name="email" type="email" placeholder="you@email.com" required>
               </div>
-            </div>
-            <div class="field">
-              <label for="femail">Email</label>
-              <input id="femail" name="email" type="email" placeholder="you@email.com" required>
-            </div>
-            <div class="field">
-              <label for="fgoal">Primary goal</label>
-              <select id="fgoal" name="goal">
-                <option>Weight Loss</option>
-                <option>Lean Muscle Building</option>
-                <option>Athletic Performance</option>
-                <option>Not sure yet</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="fmsg">Message</label>
-              <textarea id="fmsg" name="message" placeholder="Tell me a bit about your goals and schedule..."></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary" style="width:100%">Book Your FREE Consultation</button>
-            <p class="form-note">By submitting, you agree to be contacted by Quraib's coaching team about your consultation.</p>
-            <div class="form-success" id="formSuccess">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" style="color:var(--emerald);flex-shrink:0"><path d="M9 12l2 2 4-5M21 12c0 5-4 8-9 9-5-1-9-4-9-9V6l9-4 9 4v6z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              <span>Thanks — your request has been received. Quraib will reach out shortly to schedule your free consultation.</span>
-            </div>
-          </form>
+              <div class="field">
+                <label for="fgoal">Primary goal</label>
+                <select id="fgoal" name="goal">
+                  <option>Weight Loss</option>
+                  <option>Lean Muscle Building</option>
+                  <option>Athletic Performance</option>
+                  <option>Not sure yet</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="fmsg">Message</label>
+                <textarea id="fmsg" name="message" placeholder="Tell me a bit about your goals and schedule..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width:100%">Book Your FREE Consultation</button>
+              <p class="form-note">By submitting, you agree to be contacted by Quraib's coaching team about your consultation.</p>
+              <div class="form-success" id="formSuccess">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" style="color:var(--emerald);flex-shrink:0"><path d="M9 12l2 2 4-5M21 12c0 5-4 8-9 9-5-1-9-4-9-9V6l9-4 9 4v6z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>Thanks — your request has been received. Quraib will reach out shortly to schedule your free consultation.</span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="logo">
+            <span class="mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M3 12h3M18 12h3M6 7v10M18 7v10M6 12h12" stroke="#04140E" stroke-width="2.4" stroke-linecap="round"/></svg>
+            </span>
+            <span>QURAIB<small>PERSONAL&nbsp;TRAINER</small></span>
+          </a>
+          <p>Certified Personal Trainer and Gym Coach at Go GYM Dubai, Al Qusais, offering private 1-on-1 online coaching for real, sustainable results.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigate</h4>
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#programs">Programs</a>
+          <a href="#testimonials">Testimonials</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Get in touch</h4>
+          <a href="mailto:coach.quraib@gogymdubai.com">coach.quraib@gogymdubai.com</a>
+          <a href="tel:+971500000000">+971 50 000 0000</a>
+          <a href="#contact">Go GYM Dubai — Al Qusais</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Quraib. All Rights Reserved.</p>
+        <div class="footer-social">
+          <a class="social-btn" href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.7"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg></a>
+          <a class="social-btn" href="https://wa.me/971500000000" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.5 15.2L2 22l4.9-1.5A10 10 0 1012 2zm4.7 12c-.3.7-1.5 1.3-2 1.4-.5.1-1.1.1-1.8-.1-.4-.1-.9-.3-1.6-.6-2.9-1.2-4.8-4.1-4.9-4.3-.2-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5.2.5.7 1.9.8 2 .1.1.2.3 0 .5-.1.2-.1.4-.2.5-.1.2-.3.4-.4.5-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.4 2.4 1.5.3.1.4.1.6-.1.2-.2.7-.9.9-1.2.1-.2.3-.2.6-.1.3.1 1.7.9 2 1 .2.1.4.1.4.3z"/></svg></a>
+          <a class="social-btn" href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none"><path d="M14 9V6.5c0-.8.6-1.5 1.5-1.5H17V2h-2.5A4.5 4.5 0 0010 6.5V9H7v3h3v10h4V12h2.8l.7-3H14z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg></a>
+          <a class="social-btn" href="https://tiktok.com" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="none"><path d="M16 3c.3 2 1.7 3.6 4 4v3c-1.5 0-2.9-.5-4-1.3v6.6a5.7 5.7 0 11-5.7-5.7c.3 0 .6 0 .9.1v3.1a2.6 2.6 0 102.1 2.5V3H16z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg></a>
         </div>
       </div>
     </div>
-  </section>
+  </footer>
 
-</main>
+  <script>
+  (function(){
+    // scroll progress
+    var loadbar = document.getElementById('loadbar');
+    function onScroll(){
+      var h = document.documentElement;
+      var pct = (h.scrollTop) / (h.scrollHeight - h.clientHeight) * 100;
+      loadbar.style.width = pct + '%';
 
-<!-- ================= FOOTER ================= -->
-<footer>
-  <div class="wrap">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <a href="#home" class="logo">
-          <span class="mark" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none"><path d="M3 12h3M18 12h3M6 7v10M18 7v10M6 12h12" stroke="#04140E" stroke-width="2.4" stroke-linecap="round"/></svg>
-          </span>
-          <span>QURAIB<small>PERSONAL&nbsp;TRAINER</small></span>
-        </a>
-        <p>Certified Personal Trainer and Gym Coach at Go GYM Dubai, Al Qusais, offering private 1-on-1 online coaching for real, sustainable results.</p>
-      </div>
-      <div class="footer-col">
-        <h4>Navigate</h4>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#programs">Programs</a>
-        <a href="#testimonials">Testimonials</a>
-        <a href="#contact">Contact</a>
-      </div>
-      <div class="footer-col">
-        <h4>Get in touch</h4>
-        <a href="mailto:coach.quraib@gogymdubai.com">coach.quraib@gogymdubai.com</a>
-        <a href="tel:+971500000000">+971 50 000 0000</a>
-        <a href="#contact">Go GYM Dubai — Al Qusais</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <p>&copy; 2026 Quraib. All Rights Reserved.</p>
-      <div class="footer-social">
-        <a class="social-btn" href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.7"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg></a>
-        <a class="social-btn" href="https://wa.me/971500000000" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.5 15.2L2 22l4.9-1.5A10 10 0 1012 2zm4.7 12c-.3.7-1.5 1.3-2 1.4-.5.1-1.1.1-1.8-.1-.4-.1-.9-.3-1.6-.6-2.9-1.2-4.8-4.1-4.9-4.3-.2-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5.2.5.7 1.9.8 2 .1.1.2.3 0 .5-.1.2-.1.4-.2.5-.1.2-.3.4-.4.5-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.4 2.4 1.5.3.1.4.1.6-.1.2-.2.7-.9.9-1.2.1-.2.3-.2.6-.1.3.1 1.7.9 2 1 .2.1.4.1.4.3z"/></svg></a>
-        <a class="social-btn" href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none"><path d="M14 9V6.5c0-.8.6-1.5 1.5-1.5H17V2h-2.5A4.5 4.5 0 0010 6.5V9H7v3h3v10h4V12h2.8l.7-3H14z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg></a>
-        <a class="social-btn" href="https://tiktok.com" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="none"><path d="M16 3c.3 2 1.7 3.6 4 4v3c-1.5 0-2.9-.5-4-1.3v6.6a5.7 5.7 0 11-5.7-5.7c.3 0 .6 0 .9.1v3.1a2.6 2.6 0 102.1 2.5V3H16z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg></a>
-      </div>
-    </div>
-  </div>
-</footer>
+      var header = document.getElementById('siteHeader');
+      header.classList.toggle('scrolled', h.scrollTop > 40);
+    }
+    document.addEventListener('scroll', onScroll, {passive:true});
+    onScroll();
 
-<script>
-(function(){
-  // scroll progress
-  var loadbar = document.getElementById('loadbar');
-  function onScroll(){
-    var h = document.documentElement;
-    var pct = (h.scrollTop) / (h.scrollHeight - h.clientHeight) * 100;
-    loadbar.style.width = pct + '%';
-
-    var header = document.getElementById('siteHeader');
-    header.classList.toggle('scrolled', h.scrollTop > 40);
-  }
-  document.addEventListener('scroll', onScroll, {passive:true});
-  onScroll();
-
-  // mobile menu
-  var burger = document.getElementById('burgerBtn');
-  var panel = document.getElementById('mobilePanel');
-  burger.addEventListener('click', function(){
-    var open = panel.classList.toggle('open');
-    burger.classList.toggle('open', open);
-    burger.setAttribute('aria-expanded', open);
-    document.body.style.overflow = open ? 'hidden' : '';
-  });
-  panel.querySelectorAll('a').forEach(function(a){
-    a.addEventListener('click', function(){
-      panel.classList.remove('open');
-      burger.classList.remove('open');
-      burger.setAttribute('aria-expanded','false');
-      document.body.style.overflow='';
+    // mobile menu
+    var burger = document.getElementById('burgerBtn');
+    var panel = document.getElementById('mobilePanel');
+    burger.addEventListener('click', function(){
+      var open = panel.classList.toggle('open');
+      burger.classList.toggle('open', open);
+      burger.setAttribute('aria-expanded', open);
+      document.body.style.overflow = open ? 'hidden' : '';
     });
-  });
-
-  // reveal on scroll
-  var reveals = document.querySelectorAll('.reveal');
-  if('IntersectionObserver' in window){
-    var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    panel.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        panel.classList.remove('open');
+        burger.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        document.body.style.overflow='';
       });
-    },{threshold:.15, rootMargin:'0px 0px -60px 0px'});
-    reveals.forEach(function(el){ io.observe(el); });
-  } else {
-    reveals.forEach(function(el){ el.classList.add('in'); });
-  }
+    });
 
-  // FAQ accordion
-  document.querySelectorAll('.faq-item').forEach(function(item){
-    var q = item.querySelector('.faq-q');
-    var a = item.querySelector('.faq-a');
-    if(item.classList.contains('open')){ a.style.maxHeight = a.scrollHeight + 'px'; }
-    q.addEventListener('click', function(){
-      var isOpen = item.classList.contains('open');
-      document.querySelectorAll('.faq-item.open').forEach(function(openItem){
-        if(openItem !== item){
-          openItem.classList.remove('open');
-          openItem.querySelector('.faq-q').setAttribute('aria-expanded','false');
-          openItem.querySelector('.faq-a').style.maxHeight = null;
-        }
+    // reveal on scroll
+    var reveals = document.querySelectorAll('.reveal');
+    if('IntersectionObserver' in window){
+      var io = new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+        });
+      },{threshold:.15, rootMargin:'0px 0px -60px 0px'});
+      reveals.forEach(function(el){ io.observe(el); });
+    } else {
+      reveals.forEach(function(el){ el.classList.add('in'); });
+    }
+
+    // FAQ accordion
+    document.querySelectorAll('.faq-item').forEach(function(item){
+      var q = item.querySelector('.faq-q');
+      var a = item.querySelector('.faq-a');
+      if(item.classList.contains('open')){ a.style.maxHeight = a.scrollHeight + 'px'; }
+      q.addEventListener('click', function(){
+        var isOpen = item.classList.contains('open');
+        document.querySelectorAll('.faq-item.open').forEach(function(openItem){
+          if(openItem !== item){
+            openItem.classList.remove('open');
+            openItem.querySelector('.faq-q').setAttribute('aria-expanded','false');
+            openItem.querySelector('.faq-a').style.maxHeight = null;
+          }
+        });
+        item.classList.toggle('open', !isOpen);
+        q.setAttribute('aria-expanded', !isOpen);
+        a.style.maxHeight = !isOpen ? a.scrollHeight + 'px' : null;
       });
-      item.classList.toggle('open', !isOpen);
-      q.setAttribute('aria-expanded', !isOpen);
-      a.style.maxHeight = !isOpen ? a.scrollHeight + 'px' : null;
     });
-  });
 
-  // signature rail label per section
-  var railTag = document.getElementById('railTag');
-  var railMap = [
-    {id:'home', label:'SET 01 — TRAIN'},
-    {id:'why', label:'SET 02 — WHY'},
-    {id:'programs', label:'SET 03 — PROGRAMS'},
-    {id:'how', label:'SET 04 — PROCESS'},
-    {id:'about', label:'SET 05 — COACH'},
-    {id:'guarantee', label:'SET 06 — RESULTS'},
-    {id:'testimonials', label:'SET 07 — PROOF'},
-    {id:'faq', label:'SET 08 — FAQ'},
-    {id:'contact', label:'SET 09 — CONTACT'}
-  ];
-  var sectionEls = railMap.map(function(m){ return document.getElementById(m.id); }).filter(Boolean);
-  function updateRail(){
-    var pos = window.scrollY + window.innerHeight * 0.35;
-    var current = railMap[0];
-    sectionEls.forEach(function(el, i){
-      if(el.offsetTop <= pos) current = railMap[i];
+    // signature rail label per section
+    var railTag = document.getElementById('railTag');
+    var railMap = [
+      {id:'home', label:'SET 01 — TRAIN'},
+      {id:'why', label:'SET 02 — WHY'},
+      {id:'programs', label:'SET 03 — PROGRAMS'},
+      {id:'how', label:'SET 04 — PROCESS'},
+      {id:'about', label:'SET 05 — COACH'},
+      {id:'guarantee', label:'SET 06 — RESULTS'},
+      {id:'testimonials', label:'SET 07 — PROOF'},
+      {id:'faq', label:'SET 08 — FAQ'},
+      {id:'contact', label:'SET 09 — CONTACT'}
+    ];
+    var sectionEls = railMap.map(function(m){ return document.getElementById(m.id); }).filter(Boolean);
+    function updateRail(){
+      var pos = window.scrollY + window.innerHeight * 0.35;
+      var current = railMap[0];
+      sectionEls.forEach(function(el, i){
+        if(el.offsetTop <= pos) current = railMap[i];
+      });
+      if(railTag.textContent !== current.label) railTag.textContent = current.label;
+    }
+    document.addEventListener('scroll', updateRail, {passive:true});
+    updateRail();
+
+    // contact form (demo submit)
+    var form = document.getElementById('contactForm');
+    var success = document.getElementById('formSuccess');
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      if(!form.checkValidity()){ form.reportValidity(); return; }
+      success.classList.add('show');
+      form.reset();
+      success.scrollIntoView({behavior:'smooth', block:'nearest'});
     });
-    if(railTag.textContent !== current.label) railTag.textContent = current.label;
-  }
-  document.addEventListener('scroll', updateRail, {passive:true});
-  updateRail();
-
-  // contact form (demo submit)
-  var form = document.getElementById('contactForm');
-  var success = document.getElementById('formSuccess');
-  form.addEventListener('submit', function(e){
-    e.preventDefault();
-    if(!form.checkValidity()){ form.reportValidity(); return; }
-    success.classList.add('show');
-    form.reset();
-    success.scrollIntoView({behavior:'smooth', block:'nearest'});
-  });
-})();
-</script>
-</body>
-</html>
+  })();
+  </script>
+  </body>
+  </html>
